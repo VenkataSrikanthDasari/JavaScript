@@ -1,0 +1,12 @@
+.jimu-widget-document-viewer-setting { font-size: 13px; }
+.jimu-widget-document-viewer-setting .dvs-section { margin-bottom: 20px; }
+.jimu-widget-document-viewer-setting .dvs-title { font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+.jimu-widget-document-viewer-setting .dvs-help { color: #666; margin-bottom: 8px; }
+.jimu-widget-document-viewer-setting .dvs-layer { border: 1px solid #ddd; border-radius: 3px; padding: 10px; margin-bottom: 10px; }
+.jimu-widget-document-viewer-setting .dvs-grid { display: grid; grid-template-columns: 220px 1fr; gap: 6px 10px; align-items: center; margin-bottom: 8px; }
+.jimu-widget-document-viewer-setting .dvs-grid input[type=text], .jimu-widget-document-viewer-setting .dvs-grid input[type=number], .jimu-widget-document-viewer-setting .dvs-grid select { height: 28px; box-sizing: border-box; width: 100%; max-width: 360px; }
+.jimu-widget-document-viewer-setting .dvs-fields { max-height: 140px; overflow-y: auto; border: 1px solid #e5e5e5; padding: 4px 6px; max-width: 360px; }
+.jimu-widget-document-viewer-setting .dvs-fields label { display: block; }
+.jimu-widget-document-viewer-setting .dvs-check { display: block; margin: 6px 0; }
+.jimu-widget-document-viewer-setting .dvs-btn { height: 28px; padding: 0 12px; cursor: pointer; }
+.jimu-widget-document-viewer-setting .dvs-small { color: #888; font-size: 11px; }

@@ -1,0 +1,11 @@
+{
+  "name": "document-viewer-widget-tests",
+  "private": true,
+  "description": "Logic and DOM tests for the Document Viewer Web AppBuilder widget. Run: npm install && npm test",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.0"
+  }
+}

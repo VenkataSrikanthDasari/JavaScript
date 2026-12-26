@@ -1,0 +1,17 @@
+<div class="dv-root">
+  <div class="dv-row dv-layer-row">
+    <label class="dv-label" for="${id}_layer">${nls.layer}</label>
+    <select id="${id}_layer" class="dv-select" data-dojo-attach-point="layerSelect"></select>
+    <button type="button" class="dv-btn dv-refresh" title="${nls.refresh}" aria-label="${nls.refresh}" data-dojo-attach-point="refreshNode">&#x21bb;</button>
+  </div>
+  <div class="dv-hint">${nls.mapClickHint}</div>
+  <div class="dv-row">
+    <input type="search" class="dv-filter" placeholder="${nls.filterPlaceholder}" aria-label="${nls.filterPlaceholder}" data-dojo-attach-point="filterInput" />
+  </div>
+  <div class="dv-bar">
+    <span class="dv-status" role="status" aria-live="polite" data-dojo-attach-point="statusNode"></span>
+    <button type="button" class="dv-link-btn dv-hidden" data-dojo-attach-point="showAllNode">${nls.showAll}</button>
+  </div>
+  <div class="dv-list" role="list" data-dojo-attach-point="listNode"></div>
+  <button type="button" class="dv-btn dv-more dv-hidden" data-dojo-attach-point="moreNode">${nls.showMore}</button>
+</div>

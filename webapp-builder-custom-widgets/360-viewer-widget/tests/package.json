@@ -1,0 +1,16 @@
+{
+  "name": "pano360-widget-tests",
+  "private": true,
+  "description": "Logic tests for the Pano360 Web AppBuilder widget. Not part of the widget folder.",
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "node browser/run.js",
+    "pytest": "python3 -m unittest discover -s . -p 'test_*.py'"
+  },
+  "devDependencies": {
+    "acorn": "^8.12.0",
+    "dijit": "~1.17.3",
+    "dojo": "~1.17.3",
+    "puppeteer": "^23.0.0"
+  }
+}

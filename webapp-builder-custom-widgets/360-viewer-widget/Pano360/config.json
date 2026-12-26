@@ -1,0 +1,39 @@
+{
+  "layers": [],
+  "useMapClick": true,
+  "followPopup": true,
+  "clickTolerance": 6,
+  "labelField": "",
+  "highlightColor": "#e8590c",
+
+  "folderUrlTemplate": "https://gisweb.example.com/sitephotos/{SITE_ID}/",
+  "pathMappings": [],
+  "listingMode": "auto",
+  "manifestName": "manifest.json",
+  "endpointUrl": "",
+  "withCredentials": false,
+
+  "extensions": "jpg,jpeg,png,webp",
+  "includePattern": "",
+  "excludePattern": "(^|[_\\-. ])(thumb|thumbnail|tn)([_\\-. ]|$)",
+  "yawFromName": "",
+  "maxImages": 36,
+
+  "stitchMode": "auto",
+  "prestitchedPattern": "",
+  "projection": "rectilinear",
+  "hfov": 0,
+  "overlapPercent": 20,
+  "startYaw": 0,
+  "clockwise": true,
+  "featherPercent": 15,
+  "outputWidth": 0,
+  "maxOutputWidth": 8192,
+  "allowSave": true,
+
+  "viewerFov": 75,
+  "minFov": 30,
+  "maxFov": 110,
+  "autoRotate": false,
+  "autoRotateSpeed": 3
+}

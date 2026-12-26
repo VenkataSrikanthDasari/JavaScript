@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sample web.config for the IIS site (or virtual directory) that serves the photo folders.
+  Merge the parts you need into the existing web.config; don't replace it blindly.
+  Replace https://gisapps.example.com with the address of the site that hosts the Web AppBuilder app
+  (scheme + host + port, no path). Not needed when the app and the photos are on the same site.
+-->
+<configuration>
+  <appSettings>
+    <!-- Only for server/iis/list.ashx (optional). -->
+    <add key="Pano360.RootVirtualPath" value="/sitephotos/" />
+    <!-- Leave empty when the customHeaders below (or the IIS CORS module) already send Access-Control-Allow-Origin. -->
+    <add key="Pano360.AllowedOrigins" value="" />
+  </appSettings>
+  <system.webServer>
+    <!-- Option A: let IIS list each folder. Only needed when you use neither manifest.json nor list.ashx. -->
+    <directoryBrowse enabled="true" showFlags="Date, Time, Size, Extension" />
+
+    <!-- WebP and JSON files are served only if IIS knows their type. -->
+    <staticContent>
+      <remove fileExtension=".webp" />
+      <mimeMap fileExtension=".webp" mimeType="image/webp" />
+      <remove fileExtension=".json" />
+      <mimeMap fileExtension=".json" mimeType="application/json" />
+    </staticContent>
+
+    <!-- CORS: the widget reads the photos' pixels (to stitch and to draw them with WebGL) and reads the folder
+         listing, so the browser needs this header when the app is on another site. One origin only here; for
+         several, use the IIS CORS module (<cors> element) instead. -->
+    <httpProtocol>
+      <customHeaders>
+        <add name="Access-Control-Allow-Origin" value="https://gisapps.example.com" />
+        <!-- Only with Windows Authentication and the widget's "Send the user's Windows sign-in" setting: -->
+        <!-- <add name="Access-Control-Allow-Credentials" value="true" /> -->
+        <add name="Vary" value="Origin" />
+      </customHeaders>
+    </httpProtocol>
+  </system.webServer>
+</configuration>

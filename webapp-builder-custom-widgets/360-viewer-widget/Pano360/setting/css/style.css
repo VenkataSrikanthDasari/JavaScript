@@ -1,0 +1,14 @@
+.jimu-widget-pano360-setting { padding: 0 20px 20px; font-size: 13px; }
+.jimu-widget-pano360-setting .pano360-setting-section { margin-bottom: 18px; }
+.jimu-widget-pano360-setting h3 { font-size: 14px; margin: 12px 0 8px; }
+.jimu-widget-pano360-setting label { display: block; margin: 8px 0 2px; }
+.jimu-widget-pano360-setting label input[type=text],
+.jimu-widget-pano360-setting label input[type=number],
+.jimu-widget-pano360-setting label select,
+.jimu-widget-pano360-setting label textarea { display: block; width: 100%; max-width: 520px; margin-top: 3px; box-sizing: border-box; }
+.jimu-widget-pano360-setting label input[type=number] { max-width: 120px; }
+.jimu-widget-pano360-setting .pano360-check input { margin-right: 6px; }
+.jimu-widget-pano360-setting .pano360-hint { color: #777; font-size: 12px; max-width: 520px; line-height: 1.4; }
+.jimu-widget-pano360-setting .pano360-layer-list { margin: 4px 0; font-size: 12px; color: #444; }
+.jimu-widget-pano360-setting .pano360-layer-list button { margin: 2px 4px 2px 0; font-size: 12px; }
+.jimu-widget-pano360-setting .pano360-setting-error { color: #b00020; }

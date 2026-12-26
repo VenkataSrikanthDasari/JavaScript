@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Pano360 harness</title>
+<link rel="stylesheet" href="/widget/Pano360/css/style.css">
+<style>body { margin: 0; font-family: sans-serif; } #host { width: 480px; height: 420px; }</style>
+<script>
+  var dojoConfig = {
+    async: true,
+    packages: [
+      { name: 'dojo', location: '/lib/dojo' },
+      { name: 'dijit', location: '/lib/dijit' },
+      { name: 'jimu', location: '/stubs/jimu' },
+      { name: 'esri', location: '/stubs/esri' },
+      { name: 'widgets', location: '/widget' }
+    ]
+  };
+</script>
+<script src="/lib/dojo/dojo.js"></script>
+</head>
+<body>
+<div id="host"></div>
+<div id="setting-host" style="display:none"></div>
+<script>
+require(['dojo/text!widgets/Pano360/Widget.html', 'dojo/text!widgets/Pano360/config.json', 'widgets/Pano360/nls/strings',
+  'widgets/Pano360/Widget', 'dojo/Deferred'], function (html, configText, nls, Widget, Deferred) {
+  var clickHandler = null;
+  var next = null;
+  // A feature layer stub whose query answers with the feature the test asks for.
+  var layer = {
+    id: 'sites', name: 'Sites', url: 'https://gis.example.com/arcgis/rest/services/Sites/FeatureServer/0', visible: true,
+    isVisibleAtScale: function () { return true; },
+    queryFeatures: function () {
+      var d = new Deferred();
+      setTimeout(function () { d.resolve({ features: next ? [next] : [] }); }, 10);
+      return d.promise;
+    }
+  };
+  var map = {
+    width: 800, spatialReference: { wkid: 3857 }, graphicsLayerIds: ['sites'],
+    extent: { getWidth: function () { return 8000; } },
+    getScale: function () { return 10000; },
+    getLayer: function (id) { return id === 'sites' ? layer : null; },
+    addLayer: function () {}, removeLayer: function () {},
+    on: function (name, fn) { if (name === 'click') { clickHandler = fn; } return { remove: function () { clickHandler = null; } }; },
+    infoWindow: { on: function () { return { remove: function () {} }; }, getSelectedFeature: function () { return null; } }
+  };
+  var config = JSON.parse(configText);
+  config.folderUrlTemplate = window.PHOTO_BASE + '/sitephotos/{SITE_ID}/';
+  var w = new Widget({ templateString: html, nls: nls.root || nls, config: config, map: map });
+  w.placeAt(document.getElementById('host'));
+  w.startup();
+  w.onOpen();
+  window.harness = {
+    click: function (siteId) {
+      next = siteId ? { attributes: { OBJECTID: 1, SITE_ID: siteId }, geometry: { type: 'point', x: 0, y: 0 } } : null;
+      clickHandler({ mapPoint: { x: 0, y: 0 } });
+    },
+    state: function () {
+      return {
+        message: w.messageNode.textContent,
+        overlayHidden: w.overlayNode.className.indexOf('pano360-hidden') >= 0,
+        footer: w.footerNode.textContent,
+        title: w.titleNode.textContent,
+        saveDisabled: w.saveBtn.disabled,
+        current: w._current ? { kind: w._current.kind, crop: w._current.crop, w: w._current.source.width, h: w._current.source.height } : null
+      };
+    },
+    key: function (k, n) {
+      for (var i = 0; i < (n || 1); i++) {
+        w.stageNode.dispatchEvent(new KeyboardEvent('keydown', { key: k, bubbles: true }));
+      }
+    },
+    widget: w
+  };
+  window.harness.settingRoundTrip = function (done) {
+    require(['dojo/text!widgets/Pano360/setting/Setting.html', 'widgets/Pano360/setting/nls/strings', 'widgets/Pano360/setting/Setting'],
+      function (shtml, snls, Setting) {
+        var cfg = JSON.parse(configText);
+        cfg.layers = ['sites', 'dyn/3'];
+        cfg.pathMappings = [{ from: '\\\\gisfs01\\photos', to: 'https://gisfs01.example.com/photos' }];
+        var s = new Setting({ templateString: shtml, nls: snls.root || snls, config: cfg, map: map });
+        s.placeAt(document.getElementById('setting-host'));
+        s.startup();
+        var back = s.getConfig();
+        s.excludePatternNode.value = '([';
+        var refused = s.getConfig();
+        done({ cfg: cfg, back: back, refused: refused, error: s.errorNode.textContent, layerButtons: s.layerListNode.children.length });
+      });
+  };
+  window.harnessReady = true;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+.jimu-widget-pano360 { position: relative; display: flex; flex-direction: column; width: 100%; height: 100%; min-height: 320px; font-size: 13px; }
+.jimu-widget-pano360 .pano360-header { flex: 0 0 auto; padding: 4px 2px 6px; }
+.jimu-widget-pano360 .pano360-title { font-weight: bold; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jimu-widget-pano360 .pano360-sub { color: #666; font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jimu-widget-pano360 .pano360-stage { position: relative; flex: 1 1 auto; min-height: 240px; background: #222; overflow: hidden; outline: none; touch-action: none; user-select: none; -webkit-user-select: none; }
+.jimu-widget-pano360 .pano360-stage:focus { box-shadow: inset 0 0 0 2px #24b5cc; }
+.jimu-widget-pano360 .pano360-canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; cursor: grab; }
+.jimu-widget-pano360 .pano360-overlay { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px; color: #f0f0f0; text-align: center; background: rgba(0, 0, 0, 0.45); pointer-events: none; }
+.jimu-widget-pano360 .pano360-overlay.pano360-hidden { display: none; }
+.jimu-widget-pano360 .pano360-message { max-width: 90%; line-height: 1.4; word-wrap: break-word; }
+.jimu-widget-pano360 .pano360-progress { width: 60%; height: 4px; margin-top: 10px; background: rgba(255, 255, 255, 0.25); border-radius: 2px; overflow: hidden; display: none; }
+.jimu-widget-pano360 .pano360-progress.pano360-show { display: block; }
+.jimu-widget-pano360 .pano360-bar { width: 0; height: 100%; background: #24b5cc; }
+.jimu-widget-pano360 .pano360-controls { position: absolute; right: 8px; top: 8px; display: flex; flex-direction: column; }
+.jimu-widget-pano360 .pano360-btn { width: 30px; height: 30px; margin-bottom: 4px; padding: 0; border: none; border-radius: 4px; background: rgba(0, 0, 0, 0.55); color: #fff; font-size: 16px; line-height: 30px; cursor: pointer; }
+.jimu-widget-pano360 .pano360-btn:hover { background: rgba(0, 0, 0, 0.75); }
+.jimu-widget-pano360 .pano360-btn:disabled { opacity: 0.35; cursor: default; }
+.jimu-widget-pano360 .pano360-btn.pano360-hidden { display: none; }
+.jimu-widget-pano360 .pano360-footer { flex: 0 0 auto; padding: 6px 2px 0; color: #555; font-size: 12px; line-height: 1.4; }
+.jimu-widget-pano360 .pano360-footer a { color: #0079c1; }
+.jimu-widget-pano360 .pano360-warning { color: #a35200; }
+.jimu-widget-pano360 .pano360-stage:fullscreen { width: 100%; height: 100%; }
+.jimu-widget-pano360 .pano360-stage:-webkit-full-screen { width: 100%; height: 100%; }

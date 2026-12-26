@@ -1,0 +1,24 @@
+{
+  "name": "Pano360",
+  "platform": "HTML",
+  "version": "2.24",
+  "wabVersion": "2.24",
+  "author": "Srikanth",
+  "description": "Select a feature on the map to stitch the photos in its IIS folder into a 360 panorama and look around in it.",
+  "copyright": "",
+  "license": "",
+  "properties": {
+    "inPanel": true,
+    "hasConfig": true,
+    "hasStyle": true,
+    "hasUIFile": true,
+    "hasSettingPage": true,
+    "hasSettingUIFile": true,
+    "hasLocale": true,
+    "hasSettingLocale": true,
+    "hasSettingStyle": true,
+    "keepConfigAfterMapSwitched": false,
+    "IsController": false,
+    "supportMultiInstance": false
+  }
+}

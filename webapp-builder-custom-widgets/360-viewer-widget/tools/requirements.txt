@@ -1,0 +1,4 @@
+pillow
+numpy
+# only for --stitch features:
+# opencv-python-headless

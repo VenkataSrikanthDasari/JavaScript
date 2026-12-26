@@ -1,0 +1,21 @@
+<div>
+  <div class="pano360-header">
+    <div class="pano360-title" data-dojo-attach-point="titleNode">${nls.pickPrompt}</div>
+    <div class="pano360-sub" data-dojo-attach-point="subNode"></div>
+  </div>
+  <div class="pano360-stage" data-dojo-attach-point="stageNode" tabindex="0" role="application" aria-label="${nls.viewerLabel}">
+    <canvas class="pano360-canvas" data-dojo-attach-point="canvasNode"></canvas>
+    <div class="pano360-overlay" data-dojo-attach-point="overlayNode">
+      <div class="pano360-message" data-dojo-attach-point="messageNode">${nls.pickPrompt}</div>
+      <div class="pano360-progress" data-dojo-attach-point="progressWrap"><div class="pano360-bar" data-dojo-attach-point="progressBar"></div></div>
+    </div>
+    <div class="pano360-controls">
+      <button type="button" class="pano360-btn" data-dojo-attach-point="zoomInBtn" title="${nls.zoomIn}" aria-label="${nls.zoomIn}">+</button>
+      <button type="button" class="pano360-btn" data-dojo-attach-point="zoomOutBtn" title="${nls.zoomOut}" aria-label="${nls.zoomOut}">&#8722;</button>
+      <button type="button" class="pano360-btn" data-dojo-attach-point="resetBtn" title="${nls.reset}" aria-label="${nls.reset}">&#8634;</button>
+      <button type="button" class="pano360-btn" data-dojo-attach-point="fullscreenBtn" title="${nls.fullscreen}" aria-label="${nls.fullscreen}">&#9974;</button>
+      <button type="button" class="pano360-btn" data-dojo-attach-point="saveBtn" title="${nls.savePano}" aria-label="${nls.savePano}">&#8595;</button>
+    </div>
+  </div>
+  <div class="pano360-footer" data-dojo-attach-point="footerNode"></div>
+</div>

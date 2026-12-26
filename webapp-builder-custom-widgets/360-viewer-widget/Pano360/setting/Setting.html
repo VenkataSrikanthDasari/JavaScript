@@ -1,0 +1,79 @@
+<div>
+  <div class="pano360-setting-section">
+    <h3>${nls.sectionFeatures}</h3>
+    <label>${nls.layers}<input type="text" data-dojo-attach-point="layersNode" placeholder="${nls.layersPlaceholder}"></label>
+    <div class="pano360-hint">${nls.layersHint}</div>
+    <div class="pano360-layer-list" data-dojo-attach-point="layerListNode"></div>
+    <label class="pano360-check"><input type="checkbox" data-dojo-attach-point="useMapClickNode">${nls.useMapClick}</label>
+    <label class="pano360-check"><input type="checkbox" data-dojo-attach-point="followPopupNode">${nls.followPopup}</label>
+    <label>${nls.clickTolerance}<input type="number" min="1" max="50" data-dojo-attach-point="clickToleranceNode"></label>
+    <label>${nls.labelField}<input type="text" data-dojo-attach-point="labelFieldNode"></label>
+    <label>${nls.highlightColor}<input type="color" data-dojo-attach-point="highlightColorNode"></label>
+  </div>
+
+  <div class="pano360-setting-section">
+    <h3>${nls.sectionFolder}</h3>
+    <label>${nls.folderUrlTemplate}<input type="text" data-dojo-attach-point="folderUrlTemplateNode"></label>
+    <div class="pano360-hint">${nls.folderUrlHint}</div>
+    <label>${nls.pathMappings}<textarea rows="3" data-dojo-attach-point="pathMappingsNode" placeholder="\\gisfs01\photos => https://gisfs01.example.com/photos"></textarea></label>
+    <div class="pano360-hint">${nls.pathMappingsHint}</div>
+    <label>${nls.listingMode}
+      <select data-dojo-attach-point="listingModeNode">
+        <option value="auto">${nls.listingAuto}</option>
+        <option value="manifest">${nls.listingManifest}</option>
+        <option value="endpoint">${nls.listingEndpoint}</option>
+        <option value="directory">${nls.listingDirectory}</option>
+      </select>
+    </label>
+    <label>${nls.manifestName}<input type="text" data-dojo-attach-point="manifestNameNode"></label>
+    <label>${nls.endpointUrl}<input type="text" data-dojo-attach-point="endpointUrlNode" placeholder="https://gisweb.example.com/sitephotos/list.ashx?folder={folderPath}"></label>
+    <label class="pano360-check"><input type="checkbox" data-dojo-attach-point="withCredentialsNode">${nls.withCredentials}</label>
+  </div>
+
+  <div class="pano360-setting-section">
+    <h3>${nls.sectionPhotos}</h3>
+    <label>${nls.extensions}<input type="text" data-dojo-attach-point="extensionsNode"></label>
+    <label>${nls.includePattern}<input type="text" data-dojo-attach-point="includePatternNode"></label>
+    <label>${nls.excludePattern}<input type="text" data-dojo-attach-point="excludePatternNode"></label>
+    <label>${nls.yawFromName}<input type="text" data-dojo-attach-point="yawFromNameNode" placeholder="_(\d{1,3})\.jpe?g$"></label>
+    <div class="pano360-hint">${nls.yawFromNameHint}</div>
+    <label>${nls.maxImages}<input type="number" min="2" max="200" data-dojo-attach-point="maxImagesNode"></label>
+  </div>
+
+  <div class="pano360-setting-section">
+    <h3>${nls.sectionStitch}</h3>
+    <label>${nls.stitchMode}
+      <select data-dojo-attach-point="stitchModeNode">
+        <option value="auto">${nls.stitchAuto}</option>
+        <option value="stitch">${nls.stitchAlways}</option>
+        <option value="prestitched">${nls.stitchNever}</option>
+      </select>
+    </label>
+    <label>${nls.prestitchedPattern}<input type="text" data-dojo-attach-point="prestitchedPatternNode"></label>
+    <label>${nls.projection}
+      <select data-dojo-attach-point="projectionNode">
+        <option value="rectilinear">${nls.projRectilinear}</option>
+        <option value="cylindrical">${nls.projCylindrical}</option>
+        <option value="equirect">${nls.projEquirect}</option>
+      </select>
+    </label>
+    <label>${nls.hfov}<input type="number" min="0" max="360" step="0.1" data-dojo-attach-point="hfovNode"></label>
+    <label>${nls.overlapPercent}<input type="number" min="0" max="100" data-dojo-attach-point="overlapPercentNode"></label>
+    <label>${nls.startYaw}<input type="number" min="-360" max="360" step="0.1" data-dojo-attach-point="startYawNode"></label>
+    <label class="pano360-check"><input type="checkbox" data-dojo-attach-point="clockwiseNode">${nls.clockwise}</label>
+    <label>${nls.featherPercent}<input type="number" min="0" max="50" data-dojo-attach-point="featherPercentNode"></label>
+    <label>${nls.outputWidth}<input type="number" min="0" max="16384" step="2" data-dojo-attach-point="outputWidthNode"></label>
+    <label>${nls.maxOutputWidth}<input type="number" min="512" max="16384" step="2" data-dojo-attach-point="maxOutputWidthNode"></label>
+    <label class="pano360-check"><input type="checkbox" data-dojo-attach-point="allowSaveNode">${nls.allowSave}</label>
+  </div>
+
+  <div class="pano360-setting-section">
+    <h3>${nls.sectionViewer}</h3>
+    <label>${nls.viewerFov}<input type="number" min="10" max="150" data-dojo-attach-point="viewerFovNode"></label>
+    <label>${nls.minFov}<input type="number" min="10" max="150" data-dojo-attach-point="minFovNode"></label>
+    <label>${nls.maxFov}<input type="number" min="10" max="150" data-dojo-attach-point="maxFovNode"></label>
+    <label class="pano360-check"><input type="checkbox" data-dojo-attach-point="autoRotateNode">${nls.autoRotate}</label>
+    <label>${nls.autoRotateSpeed}<input type="number" min="-60" max="60" step="0.5" data-dojo-attach-point="autoRotateSpeedNode"></label>
+  </div>
+  <div class="pano360-setting-error" data-dojo-attach-point="errorNode"></div>
+</div>

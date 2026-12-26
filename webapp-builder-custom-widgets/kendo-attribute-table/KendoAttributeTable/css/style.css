@@ -1,0 +1,17 @@
+.jimu-widget-kendo-attribute-table { height: 100%; }
+.jimu-widget-kendo-attribute-table .kat-root { display: flex; flex-direction: column; height: 100%; min-height: 240px; box-sizing: border-box; font-size: 13px; }
+.jimu-widget-kendo-attribute-table .kat-toolbar { flex: 0 0 auto; }
+.jimu-widget-kendo-attribute-table .kat-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.jimu-widget-kendo-attribute-table .kat-label { font-weight: 600; }
+.jimu-widget-kendo-attribute-table .kat-select { flex: 1 1 160px; min-width: 120px; height: 28px; }
+.jimu-widget-kendo-attribute-table .kat-search { flex: 1 1 160px; min-width: 120px; height: 28px; padding: 0 6px; box-sizing: border-box; }
+.jimu-widget-kendo-attribute-table .kat-check { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; cursor: pointer; }
+.jimu-widget-kendo-attribute-table .kat-spacer { flex: 1 1 auto; }
+.jimu-widget-kendo-attribute-table .kat-btn { height: 28px; padding: 0 10px; border: 1px solid #b8c2cc; border-radius: 3px; background: #fff; cursor: pointer; white-space: nowrap; }
+.jimu-widget-kendo-attribute-table .kat-btn:hover:not([disabled]) { background: #eef3f8; }
+.jimu-widget-kendo-attribute-table .kat-btn[disabled] { opacity: .5; cursor: default; }
+.jimu-widget-kendo-attribute-table .kat-hidden { display: none; }
+.jimu-widget-kendo-attribute-table .kat-status { flex: 0 0 auto; min-height: 18px; margin-bottom: 4px; color: #4a5560; }
+.jimu-widget-kendo-attribute-table .kat-status.kat-warning { color: #a35200; }
+.jimu-widget-kendo-attribute-table .kat-grid-wrap { flex: 1 1 auto; min-height: 160px; position: relative; }
+.jimu-widget-kendo-attribute-table .kat-grid { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }

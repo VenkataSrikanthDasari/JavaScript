@@ -1,0 +1,23 @@
+<div class="kat-root">
+  <div class="kat-toolbar">
+    <div class="kat-row">
+      <label class="kat-label" for="${id}_layer">${nls.layer}</label>
+      <select id="${id}_layer" class="kat-select" data-dojo-attach-point="layerSelect"></select>
+      <input type="search" class="kat-search" placeholder="${nls.searchPlaceholder}" aria-label="${nls.searchPlaceholder}" data-dojo-attach-point="searchInput" />
+    </div>
+    <div class="kat-row kat-actions">
+      <label class="kat-check" title="${nls.extentOnlyTip}"><input type="checkbox" data-dojo-attach-point="extentToggle" /> ${nls.extentOnly}</label>
+      <label class="kat-check" title="${nls.selectedOnlyTip}"><input type="checkbox" data-dojo-attach-point="selectedToggle" /> ${nls.selectedOnly}</label>
+      <span class="kat-spacer"></span>
+      <button type="button" class="kat-btn" title="${nls.zoomSelectedTip}" data-dojo-attach-point="zoomButton">${nls.zoomSelected}</button>
+      <button type="button" class="kat-btn" title="${nls.clearSelectionTip}" data-dojo-attach-point="clearButton">${nls.clearSelection}</button>
+      <button type="button" class="kat-btn" title="${nls.refresh}" aria-label="${nls.refresh}" data-dojo-attach-point="refreshButton">&#x21bb;</button>
+      <button type="button" class="kat-btn" title="${nls.exportCsvTip}" data-dojo-attach-point="csvButton">${nls.exportCsv}</button>
+      <button type="button" class="kat-btn" title="${nls.exportExcelTip}" data-dojo-attach-point="excelButton">${nls.exportExcel}</button>
+    </div>
+  </div>
+  <div class="kat-status" role="status" aria-live="polite" data-dojo-attach-point="statusNode"></div>
+  <div class="kat-grid-wrap" data-dojo-attach-point="gridWrap">
+    <div class="kat-grid" data-dojo-attach-point="gridNode"></div>
+  </div>
+</div>

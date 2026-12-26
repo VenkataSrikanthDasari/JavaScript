@@ -1,0 +1,29 @@
+{
+  "kendo": {
+    "jqueryUrl": "https://code.jquery.com/jquery-3.7.1.min.js",
+    "scriptUrl": "https://cdn.jsdelivr.net/npm/@progress/kendo-ui@2026.3.811/umd/kendo.all.min.js",
+    "licenseScriptUrl": "",
+    "cssUrls": ["https://cdn.jsdelivr.net/npm/@progress/kendo-theme-default@14.5.0/dist/default-ocean-blue.css"],
+    "jszipUrl": "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
+    "reuseLoaded": true,
+    "loadTimeoutMs": 30000
+  },
+  "layers": [],
+  "autoDetectLayers": true,
+  "pageSize": 50,
+  "pageSizes": [25, 50, 100, 250],
+  "scrollMode": "paging",
+  "maxExportRecords": 20000,
+  "clientSortLimit": 5000,
+  "maxHighlight": 500,
+  "zoomScale": 2400,
+  "zoomOnRowClick": true,
+  "syncMapSelection": true,
+  "selectOnLayer": false,
+  "filterToExtent": false,
+  "showDomainNames": true,
+  "dateFormat": "yyyy-MM-dd HH:mm",
+  "highlightColor": "#00b4ff",
+  "searchDelayMs": 400,
+  "extentDelayMs": 500
+}

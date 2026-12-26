@@ -1,0 +1,61 @@
+<div class="kats-root">
+  <div class="kats-section">
+    <div class="kats-title">${nls.kendoTitle}</div>
+    <div class="kats-help">${nls.kendoHelp}</div>
+    <div class="kats-grid">
+      <label for="${id}_jq">${nls.jqueryUrl}</label>
+      <input id="${id}_jq" type="text" class="kats-input" data-dojo-attach-point="jqueryUrlNode" />
+      <label for="${id}_ks">${nls.scriptUrl}</label>
+      <input id="${id}_ks" type="text" class="kats-input" data-dojo-attach-point="scriptUrlNode" />
+      <label for="${id}_lic">${nls.licenseScriptUrl}</label>
+      <input id="${id}_lic" type="text" class="kats-input" placeholder="${nls.licensePlaceholder}" data-dojo-attach-point="licenseUrlNode" />
+      <label for="${id}_css">${nls.cssUrls}</label>
+      <textarea id="${id}_css" rows="2" class="kats-input" data-dojo-attach-point="cssUrlsNode"></textarea>
+      <label for="${id}_zip">${nls.jszipUrl}</label>
+      <input id="${id}_zip" type="text" class="kats-input" data-dojo-attach-point="jszipUrlNode" />
+    </div>
+    <label class="kats-check"><input type="checkbox" data-dojo-attach-point="reuseLoadedNode" /> ${nls.reuseLoaded}</label>
+  </div>
+
+  <div class="kats-section">
+    <div class="kats-title">${nls.layersTitle}</div>
+    <div class="kats-help">${nls.layersHelp}</div>
+    <div data-dojo-attach-point="layerRowsNode"></div>
+    <button type="button" class="kats-btn" data-dojo-attach-point="addLayerNode">${nls.addLayer}</button>
+    <label class="kats-check"><input type="checkbox" data-dojo-attach-point="autoDetectNode" /> ${nls.autoDetect}</label>
+  </div>
+
+  <div class="kats-section">
+    <div class="kats-title">${nls.tableTitle}</div>
+    <div class="kats-grid">
+      <label for="${id}_ps">${nls.pageSize}</label>
+      <input id="${id}_ps" type="number" min="1" max="2000" data-dojo-attach-point="pageSizeNode" />
+      <label for="${id}_pss">${nls.pageSizes}</label>
+      <input id="${id}_pss" type="text" data-dojo-attach-point="pageSizesNode" />
+      <label for="${id}_sm">${nls.scrollMode}</label>
+      <select id="${id}_sm" data-dojo-attach-point="scrollModeNode">
+        <option value="paging">${nls.scrollPaging}</option>
+        <option value="virtual">${nls.scrollVirtual}</option>
+      </select>
+      <label for="${id}_mx">${nls.maxExport}</label>
+      <input id="${id}_mx" type="number" min="1" data-dojo-attach-point="maxExportNode" />
+      <label for="${id}_df">${nls.dateFormat}</label>
+      <input id="${id}_df" type="text" data-dojo-attach-point="dateFormatNode" />
+    </div>
+    <label class="kats-check"><input type="checkbox" data-dojo-attach-point="showDomainNamesNode" /> ${nls.showDomainNames}</label>
+  </div>
+
+  <div class="kats-section">
+    <div class="kats-title">${nls.mapTitle}</div>
+    <div class="kats-grid">
+      <label for="${id}_zs">${nls.zoomScale}</label>
+      <input id="${id}_zs" type="number" min="0" data-dojo-attach-point="zoomScaleNode" />
+      <label for="${id}_hc">${nls.highlightColor}</label>
+      <input id="${id}_hc" type="color" data-dojo-attach-point="highlightColorNode" />
+    </div>
+    <label class="kats-check"><input type="checkbox" data-dojo-attach-point="zoomOnRowClickNode" /> ${nls.zoomOnRowClick}</label>
+    <label class="kats-check"><input type="checkbox" data-dojo-attach-point="syncMapSelectionNode" /> ${nls.syncMapSelection}</label>
+    <label class="kats-check"><input type="checkbox" data-dojo-attach-point="selectOnLayerNode" /> ${nls.selectOnLayer}</label>
+    <label class="kats-check"><input type="checkbox" data-dojo-attach-point="filterToExtentNode" /> ${nls.filterToExtent}</label>
+  </div>
+</div>

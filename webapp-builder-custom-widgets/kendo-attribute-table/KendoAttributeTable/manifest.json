@@ -1,0 +1,24 @@
+{
+  "name": "KendoAttributeTable",
+  "platform": "HTML",
+  "version": "2.24",
+  "wabVersion": "2.24",
+  "author": "Srikanth",
+  "description": "Shows a layer's attribute table in a Kendo UI for jQuery grid: server-side paging, sorting and filtering, search, map extent and selection sync, zoom to rows, and CSV / Excel export. Kendo UI is loaded from the addresses in the settings and needs a Telerik license.",
+  "copyright": "",
+  "license": "",
+  "properties": {
+    "inPanel": true,
+    "hasConfig": true,
+    "hasStyle": true,
+    "hasUIFile": true,
+    "hasSettingPage": true,
+    "hasSettingUIFile": true,
+    "hasLocale": true,
+    "hasSettingLocale": true,
+    "hasSettingStyle": true,
+    "keepConfigAfterMapSwitched": false,
+    "IsController": false,
+    "supportMultiInstance": false
+  }
+}

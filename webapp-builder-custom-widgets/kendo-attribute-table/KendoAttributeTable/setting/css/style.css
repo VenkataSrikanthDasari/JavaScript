@@ -1,0 +1,16 @@
+.jimu-widget-kendo-attribute-table-setting { font-size: 13px; }
+.jimu-widget-kendo-attribute-table-setting .kats-section { margin-bottom: 20px; }
+.jimu-widget-kendo-attribute-table-setting .kats-title { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+.jimu-widget-kendo-attribute-table-setting .kats-help { color: #5a6570; margin-bottom: 8px; max-width: 760px; }
+.jimu-widget-kendo-attribute-table-setting .kats-grid { display: grid; grid-template-columns: 220px minmax(200px, 520px); gap: 6px 10px; align-items: center; margin-bottom: 8px; }
+.jimu-widget-kendo-attribute-table-setting .kats-input { width: 100%; box-sizing: border-box; }
+.jimu-widget-kendo-attribute-table-setting .kats-check { display: block; margin: 4px 0; }
+.jimu-widget-kendo-attribute-table-setting .kats-layer { border: 1px solid #d5dbe1; border-radius: 4px; padding: 10px; margin-bottom: 10px; }
+.jimu-widget-kendo-attribute-table-setting .kats-fields { max-height: 300px; overflow: auto; margin: 6px 0; }
+.jimu-widget-kendo-attribute-table-setting .kats-field-table { border-collapse: collapse; }
+.jimu-widget-kendo-attribute-table-setting .kats-field-table th,
+.jimu-widget-kendo-attribute-table-setting .kats-field-table td { padding: 2px 6px; border-bottom: 1px solid #eef1f4; text-align: left; }
+.jimu-widget-kendo-attribute-table-setting .kats-field-name { font-family: monospace; }
+.jimu-widget-kendo-attribute-table-setting .kats-btn { padding: 3px 10px; cursor: pointer; }
+.jimu-widget-kendo-attribute-table-setting .kats-mini { padding: 0 4px; cursor: pointer; }
+.jimu-widget-kendo-attribute-table-setting .kats-remove { margin-top: 4px; }

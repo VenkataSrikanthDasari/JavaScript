@@ -1,0 +1,41 @@
+{
+  "source": {
+    "type": "auto",
+    "layerId": "",
+    "url": "https://earthquake.usgs.gov/arcgis/rest/services/eq/Recent_Earthquakes/MapServer/0",
+    "layerTitle": "Earthquakes (USGS, M2.5+ recent)",
+    "addToMap": true,
+    "useClassRenderer": true
+  },
+  "where": "1=1",
+  "fields": {
+    "magnitude": "",
+    "title": "",
+    "time": "",
+    "depth": "",
+    "url": "",
+    "alert": "",
+    "tsunami": "",
+    "magType": ""
+  },
+  "classes": [
+    { "label": "Minor", "max": 3, "color": "#4daf4a", "size": 18 },
+    { "label": "Light", "max": 4.5, "color": "#f2c200", "size": 22 },
+    { "label": "Moderate", "max": 6, "color": "#ff8c1a", "size": 26 },
+    { "label": "Strong", "max": 7, "color": "#e8471c", "size": 30 },
+    { "label": "Major", "max": null, "color": "#b3001b", "size": 34 }
+  ],
+  "defaultSort": "magDesc",
+  "minMagnitude": null,
+  "timeWindowHours": 0,
+  "maxFeatures": 5000,
+  "renderBatch": 200,
+  "zoomScale": 250000,
+  "zoomOnClick": true,
+  "showPopup": true,
+  "selectOnMapClick": true,
+  "clickTolerance": 8,
+  "highlightColor": "#00e5ff",
+  "showUtc": false,
+  "refreshMinutes": 5
+}

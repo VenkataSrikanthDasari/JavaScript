@@ -1,0 +1,80 @@
+<div class="eqls-root">
+  <div class="eqls-section">
+    <div class="eqls-title">${nls.sourceTitle}</div>
+    <div class="eqls-grid">
+      <label for="${id}_type">${nls.sourceType}</label>
+      <select id="${id}_type" data-dojo-attach-point="sourceTypeNode">
+        <option value="auto">${nls.sourceAuto}</option>
+        <option value="map">${nls.sourceMap}</option>
+        <option value="url">${nls.sourceUrl}</option>
+      </select>
+      <label for="${id}_layer">${nls.mapLayer}</label>
+      <select id="${id}_layer" data-dojo-attach-point="layerSelectNode"></select>
+      <label for="${id}_url">${nls.serviceUrl}</label>
+      <input id="${id}_url" type="text" class="eqls-input" data-dojo-attach-point="urlNode" />
+      <label for="${id}_lt">${nls.layerTitle}</label>
+      <input id="${id}_lt" type="text" class="eqls-input" data-dojo-attach-point="layerTitleNode" />
+      <label for="${id}_where">${nls.where}</label>
+      <input id="${id}_where" type="text" class="eqls-input" placeholder="1=1" data-dojo-attach-point="whereNode" />
+    </div>
+    <div class="eqls-help">${nls.sourceHelp}</div>
+    <label class="eqls-check"><input type="checkbox" data-dojo-attach-point="addToMapNode" /> ${nls.addToMap}</label>
+    <label class="eqls-check"><input type="checkbox" data-dojo-attach-point="useRendererNode" /> ${nls.useClassRenderer}</label>
+  </div>
+
+  <div class="eqls-section">
+    <div class="eqls-title">${nls.fieldsTitle}</div>
+    <div class="eqls-help">${nls.fieldsHelp}</div>
+    <div class="eqls-grid" data-dojo-attach-point="fieldsNode"></div>
+  </div>
+
+  <div class="eqls-section">
+    <div class="eqls-title">${nls.classesTitle}</div>
+    <div class="eqls-help">${nls.classesHelp}</div>
+    <table class="eqls-classes">
+      <thead><tr><th>${nls.classLabel}</th><th>${nls.classMax}</th><th>${nls.classColor}</th><th>${nls.classSize}</th><th></th></tr></thead>
+      <tbody data-dojo-attach-point="classRowsNode"></tbody>
+    </table>
+    <button type="button" class="eqls-btn" data-dojo-attach-point="addClassNode">${nls.addClass}</button>
+    <button type="button" class="eqls-btn" data-dojo-attach-point="resetClassesNode">${nls.resetClasses}</button>
+  </div>
+
+  <div class="eqls-section">
+    <div class="eqls-title">${nls.listTitle}</div>
+    <div class="eqls-grid">
+      <label for="${id}_sort">${nls.defaultSort}</label>
+      <select id="${id}_sort" data-dojo-attach-point="sortNode">
+        <option value="magDesc">${nls.sortMagDesc}</option>
+        <option value="magAsc">${nls.sortMagAsc}</option>
+        <option value="timeDesc">${nls.sortTimeDesc}</option>
+        <option value="timeAsc">${nls.sortTimeAsc}</option>
+      </select>
+      <label for="${id}_mm">${nls.minMagnitude}</label>
+      <input id="${id}_mm" type="number" step="0.1" min="-2" max="10" data-dojo-attach-point="minMagNode" />
+      <label for="${id}_tw">${nls.timeWindowHours}</label>
+      <input id="${id}_tw" type="number" min="0" data-dojo-attach-point="timeWindowNode" />
+      <label for="${id}_max">${nls.maxFeatures}</label>
+      <input id="${id}_max" type="number" min="1" data-dojo-attach-point="maxFeaturesNode" />
+      <label for="${id}_rb">${nls.renderBatch}</label>
+      <input id="${id}_rb" type="number" min="20" data-dojo-attach-point="renderBatchNode" />
+      <label for="${id}_rf">${nls.refreshMinutes}</label>
+      <input id="${id}_rf" type="number" min="0" data-dojo-attach-point="refreshNode" />
+    </div>
+    <label class="eqls-check"><input type="checkbox" data-dojo-attach-point="showUtcNode" /> ${nls.showUtc}</label>
+  </div>
+
+  <div class="eqls-section">
+    <div class="eqls-title">${nls.mapTitle}</div>
+    <div class="eqls-grid">
+      <label for="${id}_zs">${nls.zoomScale}</label>
+      <input id="${id}_zs" type="number" min="0" data-dojo-attach-point="zoomScaleNode" />
+      <label for="${id}_hc">${nls.highlightColor}</label>
+      <input id="${id}_hc" type="color" data-dojo-attach-point="highlightColorNode" />
+      <label for="${id}_tol">${nls.clickTolerance}</label>
+      <input id="${id}_tol" type="number" min="1" max="50" data-dojo-attach-point="toleranceNode" />
+    </div>
+    <label class="eqls-check"><input type="checkbox" data-dojo-attach-point="zoomOnClickNode" /> ${nls.zoomOnClick}</label>
+    <label class="eqls-check"><input type="checkbox" data-dojo-attach-point="showPopupNode" /> ${nls.showPopup}</label>
+    <label class="eqls-check"><input type="checkbox" data-dojo-attach-point="selectOnMapClickNode" /> ${nls.selectOnMapClick}</label>
+  </div>
+</div>

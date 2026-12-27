@@ -1,0 +1,41 @@
+/* Earthquake List widget */
+.jimu-widget-earthquake-list { height: 100%; }
+.jimu-widget-earthquake-list .eql-root { display: flex; flex-direction: column; height: 100%; min-height: 240px; font-size: 13px; box-sizing: border-box; }
+.jimu-widget-earthquake-list .eql-toolbar { flex: none; padding-bottom: 6px; border-bottom: 1px solid #e3e3e3; }
+.jimu-widget-earthquake-list .eql-row { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; flex-wrap: wrap; }
+.jimu-widget-earthquake-list .eql-search { flex: 1 1 140px; min-width: 0; height: 28px; padding: 0 8px; border: 1px solid #c8c8c8; border-radius: 3px; }
+.jimu-widget-earthquake-list .eql-field { display: inline-flex; align-items: center; gap: 4px; color: #555; }
+.jimu-widget-earthquake-list .eql-field select,
+.jimu-widget-earthquake-list .eql-field input { height: 26px; border: 1px solid #c8c8c8; border-radius: 3px; }
+.jimu-widget-earthquake-list .eql-minmag { width: 58px; padding: 0 4px; }
+.jimu-widget-earthquake-list .eql-btn { height: 28px; min-width: 28px; padding: 0 8px; border: 1px solid #c8c8c8; border-radius: 3px; background: #fafafa; cursor: pointer; }
+.jimu-widget-earthquake-list .eql-btn:hover { background: #f0f0f0; }
+.jimu-widget-earthquake-list.eql-busy .eql-btn[aria-label] { opacity: .5; }
+.jimu-widget-earthquake-list .eql-legend { display: flex; flex-wrap: wrap; gap: 4px; }
+.jimu-widget-earthquake-list .eql-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 6px; border: 1px solid #d6d6d6; border-radius: 12px; background: #fff; cursor: pointer; font-size: 12px; }
+.jimu-widget-earthquake-list .eql-chip.eql-off { opacity: .45; text-decoration: line-through; }
+.jimu-widget-earthquake-list .eql-chip-count { color: #666; }
+.jimu-widget-earthquake-list .eql-status { flex: none; padding: 4px 2px; color: #555; font-size: 12px; }
+.jimu-widget-earthquake-list .eql-status.eql-error { color: #b3001b; }
+.jimu-widget-earthquake-list .eql-list { flex: 1 1 auto; overflow-y: auto; margin: 0; padding: 0; list-style: none; }
+.jimu-widget-earthquake-list .eql-item { display: flex; align-items: center; gap: 8px; padding: 4px 6px; border-bottom: 1px solid #f0f0f0; cursor: pointer; outline: none; }
+.jimu-widget-earthquake-list .eql-item:hover { background: #f5f9fc; }
+.jimu-widget-earthquake-list .eql-item:focus { box-shadow: inset 0 0 0 2px #7ab8e8; }
+.jimu-widget-earthquake-list .eql-item.eql-selected { background: #e1f2ff; }
+.jimu-widget-earthquake-list .eql-icon { flex: none; display: flex; }
+.jimu-widget-earthquake-list .eql-main { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; }
+.jimu-widget-earthquake-list .eql-title { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jimu-widget-earthquake-list .eql-meta { color: #666; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jimu-widget-earthquake-list .eql-side { flex: none; display: flex; align-items: center; gap: 6px; }
+.jimu-widget-earthquake-list .eql-alert { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(0,0,0,.25); }
+.jimu-widget-earthquake-list .eql-alert-green { background: #2e9e3c; }
+.jimu-widget-earthquake-list .eql-alert-yellow { background: #f5d300; }
+.jimu-widget-earthquake-list .eql-alert-orange { background: #ff8c1a; }
+.jimu-widget-earthquake-list .eql-alert-red { background: #d0021b; }
+.jimu-widget-earthquake-list .eql-tsunami { padding: 0 4px; border-radius: 3px; background: #1565c0; color: #fff; font-size: 10px; }
+.jimu-widget-earthquake-list .eql-link { text-decoration: none; font-size: 14px; color: #1565c0; }
+.jimu-widget-earthquake-list .eql-empty { padding: 16px 6px; color: #777; text-align: center; }
+.jimu-widget-earthquake-list .eql-more { flex: none; margin: 6px 0; }
+.jimu-widget-earthquake-list .eql-hidden { display: none; }
+.jimu-widget-earthquake-list .eql-footer { flex: none; padding-top: 4px; border-top: 1px solid #e3e3e3; color: #888; font-size: 11px; }
+.eql-popup th { text-align: left; padding-right: 8px; font-weight: 600; }

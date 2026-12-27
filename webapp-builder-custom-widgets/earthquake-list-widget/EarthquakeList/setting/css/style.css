@@ -1,0 +1,12 @@
+/* Earthquake List widget: setting page */
+.jimu-widget-earthquake-list-setting .eqls-section { margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid #e3e3e3; }
+.jimu-widget-earthquake-list-setting .eqls-title { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+.jimu-widget-earthquake-list-setting .eqls-help { color: #666; font-size: 12px; margin: 4px 0 8px; }
+.jimu-widget-earthquake-list-setting .eqls-grid { display: grid; grid-template-columns: minmax(160px, max-content) 1fr; gap: 6px 10px; align-items: center; }
+.jimu-widget-earthquake-list-setting .eqls-input { width: 100%; box-sizing: border-box; }
+.jimu-widget-earthquake-list-setting .eqls-check { display: block; margin: 6px 0; }
+.jimu-widget-earthquake-list-setting .eqls-btn { margin-right: 6px; padding: 3px 10px; cursor: pointer; }
+.jimu-widget-earthquake-list-setting .eqls-classes { border-collapse: collapse; margin-bottom: 8px; }
+.jimu-widget-earthquake-list-setting .eqls-classes th { text-align: left; font-weight: 600; padding: 2px 6px; }
+.jimu-widget-earthquake-list-setting .eqls-classes td { padding: 2px 6px; }
+.jimu-widget-earthquake-list-setting .eqls-classes input[type="number"] { width: 64px; }

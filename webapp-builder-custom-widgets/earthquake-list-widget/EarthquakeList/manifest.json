@@ -1,0 +1,24 @@
+{
+  "name": "EarthquakeList",
+  "platform": "HTML",
+  "version": "2.24",
+  "wabVersion": "2.24",
+  "author": "Srikanth",
+  "description": "Lists every earthquake from an earthquake layer (by default the USGS M2.5+ recent earthquakes layer), with an icon sized and colored by magnitude. Click an item to zoom to it; click an earthquake on the map to find it in the list. Search, sort, minimum magnitude, time window and auto refresh.",
+  "copyright": "",
+  "license": "",
+  "properties": {
+    "inPanel": true,
+    "hasConfig": true,
+    "hasStyle": true,
+    "hasUIFile": true,
+    "hasSettingPage": true,
+    "hasSettingUIFile": true,
+    "hasLocale": true,
+    "hasSettingLocale": true,
+    "hasSettingStyle": true,
+    "keepConfigAfterMapSwitched": false,
+    "IsController": false,
+    "supportMultiInstance": false
+  }
+}

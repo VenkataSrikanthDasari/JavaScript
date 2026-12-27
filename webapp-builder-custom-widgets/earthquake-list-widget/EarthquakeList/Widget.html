@@ -1,0 +1,35 @@
+<div class="eql-root">
+  <div class="eql-toolbar">
+    <div class="eql-row">
+      <input type="search" class="eql-search" placeholder="${nls.searchPlaceholder}" aria-label="${nls.searchPlaceholder}" data-dojo-attach-point="searchInput" />
+      <button type="button" class="eql-btn" title="${nls.refresh}" aria-label="${nls.refresh}" data-dojo-attach-point="refreshButton">&#x21bb;</button>
+    </div>
+    <div class="eql-row eql-filters">
+      <label class="eql-field">${nls.sortBy}
+        <select data-dojo-attach-point="sortSelect">
+          <option value="magDesc">${nls.sortMagDesc}</option>
+          <option value="magAsc">${nls.sortMagAsc}</option>
+          <option value="timeDesc">${nls.sortTimeDesc}</option>
+          <option value="timeAsc">${nls.sortTimeAsc}</option>
+        </select>
+      </label>
+      <label class="eql-field" title="${nls.minMagnitudeTip}">${nls.minMagnitude}
+        <input type="number" class="eql-minmag" step="0.1" min="-2" max="10" placeholder="${nls.any}" data-dojo-attach-point="minMagInput" />
+      </label>
+      <label class="eql-field">${nls.timeWindow}
+        <select data-dojo-attach-point="timeSelect">
+          <option value="0">${nls.timeAll}</option>
+          <option value="1">${nls.timeHour}</option>
+          <option value="24">${nls.timeDay}</option>
+          <option value="168">${nls.timeWeek}</option>
+          <option value="720">${nls.timeMonth}</option>
+        </select>
+      </label>
+    </div>
+    <div class="eql-legend" role="group" aria-label="${nls.legendLabel}" data-dojo-attach-point="legendNode"></div>
+  </div>
+  <div class="eql-status" role="status" aria-live="polite" data-dojo-attach-point="statusNode"></div>
+  <ul class="eql-list" role="listbox" aria-label="${nls.listLabel}" data-dojo-attach-point="listNode"></ul>
+  <button type="button" class="eql-btn eql-more eql-hidden" data-dojo-attach-point="moreButton"></button>
+  <div class="eql-footer" data-dojo-attach-point="footerNode"></div>
+</div>
